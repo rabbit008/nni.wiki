@@ -49,6 +49,10 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * [X] Inconsistent version on different machine.  [#859](https://github.com/Microsoft/nni/issues/859) 
 * _investigations_: A better tuner installation experience. [#858](https://github.com/Microsoft/nni/issues/858) 
 
+
+## Docs,Blogs,Samples,Articles ##
+* [ ] Latest paper for NAS (AutoML blog/analysis). [#1160](https://github.com/Microsoft/nni/issues/1160) 
+
 -------------
 ## Long term Architecture Investigation
 * _investigations_: NNI for tuning system parameters [#860](https://github.com/Microsoft/nni/issues/860) 
