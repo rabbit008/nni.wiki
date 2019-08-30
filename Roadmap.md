@@ -33,7 +33,7 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * [ ] PAI Integration: fault tolerance for trial failure (when trials having dependency) [#883](https://github.com/Microsoft/nni/issues/883)
 * [ ] _(In Progress)Assign dedicated resources (such as GPU) to Tuner [#874](https://github.com/Microsoft/nni/issues/874)_
 * [ ] _(In Progress)Speed up HPO with intermediate result [#1229](https://github.com/Microsoft/nni/issues/1229)_
-* [ ]【check】 NNI CTRL support HDFS trial query from PAI [#884](https://github.com/Microsoft/nni/issues/884)
+* [ ] NNI CTRL support HDFS trial query from PAI [#884](https://github.com/Microsoft/nni/issues/884)
 
 ### Web Portal
 * [X] add intermediate result graph [#839](https://github.com/Microsoft/nni/issues/839)
