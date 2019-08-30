@@ -49,7 +49,7 @@ As always, we will listen to your feedback and adapt our plans if needed.
 * [X] Support NNI remote mode on Windows [#1053](https://github.com/Microsoft/nni/issues/1053) 
 * [X] Support NNI PAI mode on Windows [#1051](https://github.com/Microsoft/nni/issues/1051) 
 * [X] Inconsistent version on different machine.  [#859](https://github.com/Microsoft/nni/issues/859) 
-* investigations: A better tuner installation experience. [#858](https://github.com/Microsoft/nni/issues/858) 
+* [ ] investigations: A better tuner installation experience. [#858](https://github.com/Microsoft/nni/issues/858) 
 * [ ] _(In Progress)Support automatic model compression on NNI [#876](https://github.com/Microsoft/nni/issues/876)_
 
 ### Docs,Blogs,Samples,Articles ###
@@ -60,8 +60,9 @@ As always, we will listen to your feedback and adapt our plans if needed.
 
 -------------
 ## Long term Architecture Investigation
-* investigations: NNI for tuning system parameters [#860](https://github.com/Microsoft/nni/issues/860) 
 * [X] Auto feature extraction [#877](https://github.com/Microsoft/nni/issues/877) 
+* [ ] investigations: NNI for tuning system parameters [#860](https://github.com/Microsoft/nni/issues/860) 
+
 
 -------------
 ## Engineering efforts like CICD
