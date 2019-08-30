@@ -29,18 +29,16 @@ As always, we will listen to your feedback and adapt our plans if needed.
 
 ### Training Service
 * [X] Work out a plan for HDFS quota handling and authentication in NNI. [#836](https://github.com/Microsoft/nni/issues/836)
-* Assign dedicated resources (such as GPU) to Tuner [#874](https://github.com/Microsoft/nni/issues/874)
-* Show PAI job link in NNI trial section. [#837](https://github.com/Microsoft/nni/issues/837)
-* NNI CTRL support HDFS trial query from PAI [#884](https://github.com/Microsoft/nni/issues/884)
-* PAI Integration: fault tolerance for trial failure (when trials having dependency) [#883](https://github.com/Microsoft/nni/issues/883)
+* [ ] Assign dedicated resources (such as GPU) to Tuner [#874](https://github.com/Microsoft/nni/issues/874)
+* [ ] PAI Integration: fault tolerance for trial failure (when trials having dependency) [#883](https://github.com/Microsoft/nni/issues/883)
 * [ ] Assign dedicated resources (such as GPU) to Tuner [#874](https://github.com/Microsoft/nni/issues/874)
 * [ ] Speed up HPO with intermediate result [#1229](https://github.com/Microsoft/nni/issues/1229)
-
+* [ ]【check】 NNI CTRL support HDFS trial query from PAI [#884](https://github.com/Microsoft/nni/issues/884)
 ### Web Portal
 * [X] add intermediate result graph [#839](https://github.com/Microsoft/nni/issues/839)
 * [X] optimize hyper-parameter graph [#840](https://github.com/Microsoft/nni/issues/840) 
 * [X] support intermediate result is dict [#824](https://github.com/Microsoft/nni/issues/824) 
-* [ ] _(In Progress)Support resubmit the same trial again [#1268](https://github.com/Microsoft/nni/issues/1268) 
+* [ ] _(In Progress)Support resubmit the same trial again [#1498](https://github.com/Microsoft/nni/issues/1498) 
 
 ### Onboarding and Upgrading Experience
 * [X] Support NNI local mode on Windows [#875](https://github.com/Microsoft/nni/issues/875)
@@ -53,6 +51,8 @@ As always, we will listen to your feedback and adapt our plans if needed.
 ### Docs,Blogs,Samples,Articles ###
 * [X] Doc for "how to implement your own training service" [#838](https://github.com/Microsoft/nni/issues/838)
 * [ ] Latest paper for NAS (AutoML blog/analysis). [#1160](https://github.com/Microsoft/nni/issues/1160) 
+* [ ] Add citation details about NNI [#651](https://github.com/Microsoft/nni/issues/651)
+* [ ] Tutorial for automatically tuning SPTAG on NNI [#1059](https://github.com/Microsoft/nni/issues/1059)
 
 -------------
 ## Long term Architecture Investigation
